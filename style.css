@@ -1,0 +1,46 @@
+#btn{
+  align-items:center;
+  justify-content:center;
+  display:flex;
+}
+#plus{
+  width:100px;
+  height:25px;
+  border-radius:7px;
+  background-color:black;
+  color:white;
+  
+}
+#minus{
+    width:100px;
+  height:25px;
+    border-radius:7px;
+margin-left:10px;
+    background-color:black;
+  color:white;
+}
+#reset{
+    width:100px;
+  height:25px;
+  border-radius:7px;
+  margin-left:10px;
+  background-color:black;
+  color:white;
+}
+h2{
+  text-align:center;
+  font-family:'poppins';
+  color:white;
+  font-size:75px;
+  
+}
+body{
+  background-color:black;
+  
+}
+h1{
+    text-align:center;
+    color:rgb(135, 206, 235)
+        
+
+}
